@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Mazaj-Eco</title>
+
+    <link rel="shortcut icon" href="./assets/images/logo.png" type="image/png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="./assets/styles/main.css">
+    <link rel="stylesheet" href="./assets/styles/home.css">
+    <link rel="stylesheet" href="./assets/styles/contact.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="./index.html">
+                <img src="./assets/images/logo-dark-noTxt.png" style="max-width: 50px;" alt="Mazaj logo">
+                MAZAJ<span style="color: var(--main-green);">ECO</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./index.html#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./index.html#benefits">Why Us</a></li>
+                    <li class="nav-item"><a class="nav-link active btn btn-custom ms-lg-3 mt-3 mt-lg-0 text-white"
+                            href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-contact d-flex align-items-center text-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h1 class="hero-head mb-3 text-white">Get in Touch</h1>
+                    <p class="lead text-white mb-4 opacity-75">
+                        Have questions? We'd love to hear from you. Reach out to our team anytime.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Information Section -->
+    <section id="contact-info" class="py-5">
+        <div class="container py-5">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="contact-card text-center p-4">
+                        <div class="contact-icon mb-3">
+                            <i class="fa-solid fa-map-location-dot fa-3x"></i>
+                        </div>
+                        <h3 class="h5 fw-bold mb-2">Location</h3>
+                        <p class="text-muted">Coming Soon</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="contact-card text-center p-4">
+                        <div class="contact-icon mb-3">
+                            <i class="fa-solid fa-envelope fa-3x"></i>
+                        </div>
+                        <h3 class="h5 fw-bold mb-2">Email</h3>
+                        <p class="text-muted"><a href="mailto:team@mazaj-eco.com"
+                                class="text-decoration-none">team@mazaj-eco.com</a></p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="contact-card text-center p-4">
+                        <div class="contact-icon mb-3">
+                            <i class="fa-solid fa-phone fa-3x"></i>
+                        </div>
+                        <h3 class="h5 fw-bold mb-2">Phone</h3>
+                        <p class="text-muted">Coming Soon</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact-form" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+                    <div class="text-center mb-5">
+                        <h6 class="text-uppercase" style="color: var(--earth-brown);">Send Us a Message</h6>
+                        <h2 class="mb-3">We'd Love to Hear From You</h2>
+                        <p class="text-muted">Fill out the form below and we'll get back to you as soon as possible.</p>
+                    </div>
+
+                    <form class="contact-form-wrapper bg-white p-5 rounded shadow-sm">
+                        <div class="mb-4">
+                            <label for="contactName" class="form-label fw-bold">Full Name</label>
+                            <input type="text" class="form-control form-control-lg" id="contactName"
+                                placeholder="Your name" required>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="contactEmail" class="form-label fw-bold">Email Address</label>
+                            <input type="email" class="form-control form-control-lg" id="contactEmail"
+                                placeholder="Your email" required>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="contactSubject" class="form-label fw-bold">Subject</label>
+                            <input type="text" class="form-control form-control-lg" id="contactSubject"
+                                placeholder="What is this about?" required>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="contactMessage" class="form-label fw-bold">Message</label>
+                            <textarea class="form-control form-control-lg" id="contactMessage" rows="6"
+                                placeholder="Tell us more..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-custom btn-lg w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center text-lg-start py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <img src="./assets/images/logo-light-noBg.png" class="footer-logo" alt="Mazaj Eco logo captioned">
+                    <p class="small">Turning waste into wealth. Join our journey to a greener planet.</p>
+                </div>
+                <div class="col-md-4 mt-5">
+                    <h5 class="fw-bold text-uppercase">Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="./index.html" class="text-decoration-none opacity-75">Home</a></li>
+                        <li><a href="./index.html#process" class="text-decoration-none opacity-75">Process</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mt-5">
+                    <h5 class="fw-bold text-uppercase">Contact</h5>
+                    <p class="small"><i class="fa-solid fa-envelope me-2"></i> team@mazaj-eco.com</p>
+                </div>
+            </div>
+            <hr class="opacity-25">
+            <div class="text-center small opacity-75">
+                © 2026 Mazaj-Eco Team. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

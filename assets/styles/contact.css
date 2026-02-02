@@ -1,0 +1,87 @@
+/* ================= Hero Contact Section ================= */
+.hero-contact {
+    background: linear-gradient(135deg, rgba(8, 68, 30, 0.85) 0%, rgba(103, 73, 49, 0.85) 100%),
+        url("../images/hero-bg.png") no-repeat center center;
+    background-size: cover;
+    min-height: 80vh;
+    position: relative;
+}
+
+/* ================= Contact Information Cards ================= */
+#contact-info {
+    background-color: #ffffff;
+}
+
+.contact-card {
+    background-color: #fff;
+    border-radius: 15px;
+    border-top: 5px solid var(--earth-brown);
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(8, 68, 30, 0.15);
+}
+
+.contact-icon i {
+    color: var(--main-green);
+}
+
+.contact-card a {
+    color: var(--main-green);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.contact-card a:hover {
+    opacity: 0.8;
+}
+
+/* ================= Contact Form Section ================= */
+#contact-form {
+    background-color: #f9f9f9;
+}
+
+.contact-form-wrapper {
+    border-top: 5px solid var(--main-green);
+}
+
+.form-label {
+    color: var(--dark-text);
+    margin-bottom: 8px;
+}
+
+.form-control,
+.form-control-lg {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    color: var(--dark-text);
+}
+
+.form-control:focus,
+.form-control-lg:focus {
+    border-color: var(--main-green);
+    box-shadow: 0 0 0 0.2rem rgba(8, 68, 30, 0.15);
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 768px) {
+    .hero-contact {
+        min-height: 60vh;
+    }
+
+    .hero-head {
+        font-size: 40px;
+    }
+
+    .contact-form-wrapper {
+        padding: 2rem 1.5rem !important;
+    }
+
+    .contact-card {
+        margin-bottom: 20px;
+    }
+}

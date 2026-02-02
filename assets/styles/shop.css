@@ -1,0 +1,130 @@
+/* ================= Hero Shop Section ================= */
+.hero-shop {
+    background: linear-gradient(135deg, rgba(8, 68, 30, 0.85) 0%, rgba(103, 73, 49, 0.85) 100%),
+        url("../images/hero-bg.png") no-repeat center center;
+    background-size: cover;
+    min-height: 80vh;
+    position: relative;
+}
+
+/* ================= Shop Products Section ================= */
+#shop-products {
+    background-color: #ffffff;
+}
+
+.product-card {
+    border: 1px solid #eee;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(8, 68, 30, 0.15) !important;
+    border-color: var(--main-green);
+}
+
+.product-image {
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-body {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-body h3 {
+    color: var(--dark-text);
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.product-specs {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.spec-item {
+    font-size: 0.85rem;
+    padding: 5px 10px;
+    background-color: #f0f8f4;
+    border-radius: 5px;
+    color: var(--main-green);
+    font-weight: 500;
+}
+
+.product-price {
+    color: var(--earth-brown) !important;
+    font-family: "Montserrat";
+}
+
+.btn-custom {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 768px) {
+    .hero-shop {
+        min-height: 60vh;
+    }
+
+    .hero-head {
+        font-size: 40px;
+    }
+
+    .product-image {
+        height: 200px;
+    }
+
+    .product-card {
+        margin-bottom: 20px;
+    }
+
+    .product-specs {
+        gap: 8px;
+    }
+
+    .spec-item {
+        font-size: 0.75rem;
+        padding: 4px 8px;
+    }
+}
+
+@media (max-width: 576px) {
+    .product-image {
+        height: 180px;
+    }
+
+    .product-body {
+        padding: 1.5rem !important;
+    }
+
+    .d-flex {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .btn-custom {
+        width: 100%;
+    }
+}

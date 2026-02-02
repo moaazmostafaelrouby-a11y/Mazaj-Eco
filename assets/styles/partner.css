@@ -1,0 +1,89 @@
+/* ================= Hero Partner Section ================= */
+.hero-partner {
+    background: linear-gradient(135deg, rgba(8, 68, 30, 0.85) 0%, rgba(103, 73, 49, 0.85) 100%),
+        url("../images/hero-bg.png") no-repeat center center;
+    background-size: cover;
+    min-height: 100vh;
+    position: relative;
+}
+
+/* ================= Partner Benefits Cards ================= */
+#partner-benefits {
+    background-color: #ffffff;
+}
+
+.benefit-card {
+    background-color: #fff;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    border-left: 5px solid var(--main-green);
+    /* Green accent on left */
+}
+
+.benefit-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(8, 68, 30, 0.15) !important;
+}
+
+.benefit-icon i {
+    color: var(--earth-brown);
+    /* Icons in brown */
+}
+
+/* ================= Partner Form Section ================= */
+#partner-form {
+    background-color: #f9f9f9;
+}
+
+.partner-form {
+    border-top: 5px solid var(--earth-brown);
+}
+
+.form-label {
+    color: var(--dark-text);
+    margin-bottom: 8px;
+}
+
+.form-control,
+.form-control-lg {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    color: var(--dark-text);
+}
+
+.form-control:focus,
+.form-control-lg:focus {
+    border-color: var(--main-green);
+    box-shadow: 0 0 0 0.2rem rgba(8, 68, 30, 0.15);
+}
+
+.input-group-text {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    color: var(--dark-text);
+    font-weight: 600;
+}
+
+.form-control:focus~.input-group-text {
+    border-color: var(--main-green);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-partner {
+        min-height: 70vh;
+    }
+
+    .hero-head {
+        font-size: 40px;
+    }
+
+    .partner-form {
+        padding: 2rem 1.5rem !important;
+    }
+
+    .benefit-card {
+        margin-bottom: 20px;
+    }
+}

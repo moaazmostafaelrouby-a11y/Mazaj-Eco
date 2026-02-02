@@ -1,0 +1,79 @@
+.hero {
+    background: linear-gradient(rgba(33, 33, 33, 0.7), rgba(33, 33, 33, 0.6)), url("../images/hero-bg.png") no-repeat center center;
+    background-size: cover;
+    min-height: 100vh;
+    /* Full viewport height */
+    position: relative;
+}
+
+.hero-head {
+    font-size: 60px;
+}
+
+/* about section */
+
+/* ================= About Section Details ================= */
+
+/* Letter Spacing for the small title "OUR STORY" */
+.ls-2 {
+    letter-spacing: 2px;
+}
+
+/* The Decorative Box behind the image */
+.about-bg-shape {
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    width: 100%;
+    height: 100%;
+    border: 5px solid var(--earth-brown);
+    /* Brown Border */
+    border-radius: 10px;
+    z-index: 0;
+    /* Puts it behind the image */
+    opacity: 0.3;
+    /* Makes it subtle */
+}
+
+/* Ensure the image sits on top of the shape */
+.z-1 {
+    z-index: 1;
+}
+
+/* Responsive adjustment for the shape on mobile */
+@media (max-width: 768px) {
+    .about-bg-shape {
+        top: -10px;
+        left: -10px;
+    }
+}
+
+/* ================= Process Cards ================= */
+#process {
+    background-color: #fff4e5;
+}
+
+.process-card {
+    background-color: #fff;
+    /* White card stands out on beige bg */
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+    border-top: 5px solid var(--main-green);
+    /* Green accent on top */
+}
+
+.process-card:hover {
+    transform: translateY(-10px);
+    /* Lift up on hover */
+}
+
+.icon-box i {
+    color: var(--earth-brown);
+    /* Icons in brown */
+}
+
+/* ================= Utilities ================= */
+/* Helper to make text green via class */
+.text-success {
+    color: var(--main-green) !important;
+}
